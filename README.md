@@ -48,7 +48,3 @@ Components read data through selectors, so filtering and totals are calculated i
 ## Limitations
 
 This is a front-end demo. It has no server or login, and each browser keeps its own copy of the data. Do not enter real employee information.
-
-## Credits
-
-Built with AI assistance from Claude.
